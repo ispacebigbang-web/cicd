@@ -15,6 +15,6 @@ public class homeController {
     }
     @GetMapping("/hicicd2")
     public String hicicd2() {
-        return "hicicd ㅗ1216ㅗ";
+        return "hicicd ㅗ1216hㅗ";
     }
 }
